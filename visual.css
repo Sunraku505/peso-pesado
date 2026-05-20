@@ -1,0 +1,621 @@
+/* =========================================
+   FONTE PRINCIPAL
+========================================= */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap');
+
+
+/* =========================================
+   RESET GLOBAL
+========================================= */
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html{
+
+    scroll-behavior: smooth;
+}
+
+/* =========================================
+   VARIÁVEIS DO TEMA
+========================================= */
+:root{
+
+    --cor-principal: #d62828;
+    --cor-principal-hover: #b71c1c;
+
+    --cor-fundo: #0f0f0f;
+    --cor-card: #1a1a1a;
+    --cor-card-hover: #242424;
+
+    --cor-texto: #f5f5f5;
+    --cor-texto-secundario: #bdbdbd;
+
+    --sombra-forte: 0 10px 35px rgba(0,0,0,0.45);
+    --transicao: 0.3s ease;
+
+}
+
+
+/* =========================================
+   ESTILO GERAL DO BODY
+========================================= */
+body{
+
+    font-family: 'Poppins', sans-serif;
+
+    background:
+    linear-gradient(
+        rgba(0,0,0,0.75),
+        rgba(0,0,0,0.9)
+    ),
+
+    url('https://images.unsplash.com/photo-1504674900247-0877df9cc836?q=80&w=1920&auto=format&fit=crop');
+
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+
+    color: var(--cor-texto);
+
+    min-height: 100vh;
+
+    line-height: 1.7;
+}
+
+
+/* =========================================
+   HEADER E NAVEGAÇÃO
+========================================= */
+header{
+
+    width: 100%;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    padding: 25px 8%;
+
+    position: sticky;
+    top: 0;
+
+    z-index: 999;
+
+    backdrop-filter: blur(12px);
+
+    background: rgba(10,10,10,0.7);
+
+    border-bottom: 1px solid rgba(255,255,255,0.05);
+
+}
+
+
+/* LOGO */
+.logo-area{
+
+    display: inline-block; 
+    font-size: 2rem;
+    font-weight: 800;
+
+    text-decoration: none;
+
+    color: white;
+
+    letter-spacing: 2px;
+
+    transition: var(--transicao);
+
+}
+
+.logo-area:hover{
+
+    transform: scale(1.05);
+
+    color: var(--cor-principal);
+
+}
+
+
+/* MENU DE NAVEGAÇÃO */
+nav{
+
+    display: flex;
+    gap: 30px;
+
+}
+
+nav a{
+
+    color: rgb(255, 255, 255);
+
+    text-decoration: none;
+
+    font-weight: 500;
+
+    position: relative;
+
+    transition: var(--transicao);
+
+}
+
+nav a::after{
+
+    content: '';
+
+    width: 0%;
+    height: 2px;
+
+    background: var(--cor-principal);
+
+    position: absolute;
+
+    left: 0;
+    bottom: -6px;
+
+    transition: var(--transicao);
+
+}
+
+nav a:hover{
+
+    color: var(--cor-principal);
+
+}
+
+nav a:hover::after{
+
+    width: 100%;
+
+}
+
+
+/* =========================================
+   CONTEÚDO PRINCIPAL
+========================================= */
+main{
+
+    width: 100%;
+    max-width: 1300px;
+
+    margin: auto;
+
+    padding: 60px 30px;
+
+}
+
+
+/* =========================================
+   SEÇÃO DE APRESENTAÇÃO
+========================================= */
+.apresentacao{
+
+    display: flex;
+    flex-direction: column;
+
+    gap: 40px;
+
+    margin-top: 80px;
+
+}
+
+
+/* CAIXA DA HISTÓRIA */
+.topo{
+
+    background: rgba(20,20,20,0.7);
+
+    border: 1px solid rgba(255,255,255,0.05);
+
+    border-radius: 24px;
+
+    padding: 50px;
+
+    box-shadow: var(--sombra-forte);
+
+    backdrop-filter: blur(10px);
+
+}
+
+
+/* TEXTO DA HISTÓRIA */
+.frase{
+
+    font-size: 1.5rem;
+
+    font-weight: 100;
+
+    line-height: 1.5;
+
+    display: block;
+    
+    width: 100%;
+
+    color: rgb(168, 164, 164);
+}
+
+.frase:hover h2{
+
+    color: var(--cor-principal);
+}
+
+/* =========================================
+   INTRODUÇÃO
+========================================= */
+.introducao{
+
+    background: rgba(26,26,26,0.85);
+
+    padding: 45px;
+
+    border-radius: 24px;
+
+    box-shadow: var(--sombra-forte);
+
+    transition: var(--transicao);
+
+}
+
+.introducao:hover{
+    transform: translateY(-4px);
+}
+
+.introducao h2{
+
+    font-size: 3rem;
+    
+    margin-bottom: 20px;
+
+    color: var(--cor-principal);
+}
+
+.introducao p{
+
+    color: var(--cor-texto-secundario);
+
+    font-size: 1.05rem;
+}
+
+
+/* CHAMADA FINAL (CALL TO ACTION) */
+#call{
+
+    margin-top: 25px;
+
+    font-weight: 600;
+
+    font-size: 1.15rem;
+
+    color: white;
+}
+
+
+/* BOTÃO DE PEDIDO */
+.redirecionamento{
+    margin-top: 25px;
+    margin-bottom: 20%;
+    display: flex;
+    justify-content: center;
+}
+
+.instagram a{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    text-decoration: none;
+    color: white;
+    transition: 0.3s ease;
+}
+
+.instagram svg{
+    width: 24px;
+    height: 24px;
+    color: white;
+    transition: 0.3s ease;
+}
+
+.instagram a:hover{
+    color: var(--cor-principal);
+}
+
+.instagram a:hover svg{
+    color: var(--cor-principal);
+}
+
+.btn{
+
+    display: inline-block; 
+    background: linear-gradient(
+        135deg,
+        var(--cor-principal),
+        #ff4d4d
+    );
+
+    color: white;
+
+    text-decoration: none;
+
+    padding: 18px 45px;
+
+    border-radius: 999px;
+
+    font-size: 1.1rem;
+    font-weight: 700;
+
+    transition: var(--transicao);
+
+    box-shadow: 0 10px 30px rgba(214,40,40,0.35);
+
+}
+
+.btn:hover{
+
+    transform: translateY(-5px) scale(1.03);
+    
+}
+
+.ig {
+
+    font-size: 1.2rem;
+
+    font-weight: 300;
+
+    transition: var(--transicao);
+
+}
+
+/* =========================================
+   CARDÁPIO
+========================================= */
+#cardapio {
+    margin-top: 120px;
+
+    scroll-margin-top: 15vh; 
+}
+
+/* =========================================
+   BOTÕES DE NAVEGAÇÃO DO CARDÁPIO
+========================================= */
+.rolagem {
+    font-size: 1rem;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap; /* Garante que os botões quebrem linha em telas de celular */
+    gap: 15px;
+    margin-bottom: 50px;
+    margin-top: 20px;
+}
+
+/* Estilo geral de todos os botões */
+.rolagem a {
+    color: white;
+    text-decoration: none;
+    padding: 12px 24px;
+    border-radius: 30px; /* Bordas arredondadas estilo pílula */
+    font-weight: 600;
+    text-transform: uppercase;
+    font-size: 0.85rem;
+    letter-spacing: 0.5px;
+    background: rgba(255, 255, 255, 0.05); /* Fundo sutil */
+    border: 1px solid rgba(255, 255, 255, 0.15);
+    transition: all 0.3s ease; /* Transição suave para o efeito de hover */
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+/* Efeito ao passar o mouse por cima (Hover) */
+.rolagem a:hover {
+    background: var(--cor-principal, #ff4757); /* Usa sua cor principal ou um vermelho moderno de fallback */
+    border-color: var(--cor-principal, #ff4757);
+    color: #fff;
+    transform: translateY(-2px); /* Efeito flutuante leve */
+    box-shadow: 0 6px 12px rgba(0, 0, 0, 0.2);
+}
+
+/* Efeito ao clicar no botão */
+.rolagem a:active {
+    transform: translateY(0);
+}
+
+
+/* =========================================
+   CORREÇÃO DO REDIRECIONAMENTO (SCROLL)
+========================================= */
+#principais, 
+#acompanhamentos, 
+#bebidas, 
+#sobremesas {
+    /* Ajuste os 100px para mais ou para menos dependendo da altura do seu cabeçalho fixo */
+    scroll-margin-top: 100px; 
+    scroll-behavior: smooth;
+}
+
+.menu{
+
+    width: 100%;
+
+    font-size: 2.7rem;
+
+    font-weight: 800;
+
+    text-align: center;
+
+    margin-bottom: 40px;
+
+    color: var(--cor-principal);
+}
+
+/* CONTAINER GERAL DO CARDÁPIO */
+.menu-container{
+
+    display: flex;
+
+    flex-direction: column;
+
+    gap: 50px;
+}
+
+
+/* CADA CATEGORIA DO CARDÁPIO */
+.menu-container section{
+
+    background: rgba(20,20,20,0.75);
+
+    border: 1px solid rgba(255,255,255,0.05);
+
+    border-radius: 24px;
+
+    padding: 30px;
+
+    box-shadow: var(--sombra-forte);
+
+    backdrop-filter: blur(8px);
+
+    display: flex;
+
+    flex-direction: column;
+}
+
+
+/* TÍTULO DE CADA CATEGORIA */
+.menu-container section > h3{
+
+    font-size: 2rem;
+
+    margin-bottom: 25px;
+
+    color: var(--cor-principal);
+
+    border-left: 4px solid var(--cor-principal);
+
+    padding-left: 12px;
+}
+
+.junto, .pf, .acomp, .drink, .doce{
+
+    font-size: 1.5rem;
+
+    margin-bottom: 25px;
+
+    color: var(--cor-principal);
+
+    border-left: 4px solid var(--cor-principal);
+
+    padding-left: 12px;
+}
+
+/* GRID DOS ITENS */
+/* Mapeado estritamente para conversar com a classe ".grid" presente no seu HTML */
+.menu-container section .grid{
+
+    display: grid;
+    
+    grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); 
+
+    gap: 20px;
+}
+
+
+/* CARD DE CADA ITEM */
+.item{
+
+    background: var(--cor-card);
+
+    border-radius: 18px;
+
+    overflow: hidden;
+
+    transition: var(--transicao);
+
+    box-shadow: var(--sombra-forte);
+
+    border: 1px solid rgba(255,255,255,0.04);
+
+    display: flex;
+
+    flex-direction: column;
+}
+
+.item:hover{
+
+    transform: translateY(-6px);
+
+    background: var(--cor-card-hover);
+}
+
+
+/* IMAGEM DO ITEM */
+.item img{
+
+    width: 100%;
+    
+    height: 160px;
+
+    object-fit: cover;
+
+    user-select: none;
+    -webkit-user-drag: none;
+}
+
+/* =========================================
+   CONTATO
+========================================= */
+.informacoes {
+
+    margin-top: 40px;
+
+    margin-bottom: 40px;
+}
+
+.informacoes h2 {
+
+    font-size: 2rem;
+
+    margin-bottom: 20px;
+
+    color: var(--cor-principal);
+}
+
+.informacoes p {
+    
+    color: var(--cor-texto-secundario);
+
+    font-size: 1.05rem;
+
+    margin-bottom: 10px;
+}
+
+.informacoes strong {
+
+    color: var(--cor-texto);    
+}
+
+.apelo {
+    
+    font-size: 1.2rem;
+
+    font-weight: 300;
+
+    color: white;
+
+    margin-bottom: 20px;
+}
+
+.final-msg {
+
+    margin-top: 40px;
+
+    text-align: center;
+
+    font-size: 1.2rem;
+}
+
+footer {
+
+    font-size: small;
+
+    color: rgb(138, 138, 138);
+
+    text-align: center;
+}
